@@ -1,0 +1,80 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[left=0.5in,right=0.5in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\setlist{nosep}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\color{blue!60!black}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{12pt}{6pt}
+
+\begin{document}
+
+% Header
+\begin{center}
+{\LARGE \textbf{John Doe}} \\
+\vspace{4pt}
+john.doe@email.com | +1-234-567-8900 | linkedin.com/in/johndoe \\
+\end{center}
+
+\vspace{10pt}
+
+% Education
+\section*{Education}
+\textbf{University Name} \hfill \textit{May 2024} \\
+Bachelor of Science in Computer Science \hfill GPA: 3.8/4.0 \\
+
+% Skills
+\section*{Technical Skills}
+\textbf{Languages:} Python, JavaScript, Java, C++, SQL \\
+\textbf{Frameworks:} React, Node.js, FastAPI, Django, TensorFlow \\
+\textbf{Tools:} Git, Docker, AWS, MongoDB, PostgreSQL \\
+
+% Experience
+\section*{Experience}
+\textbf{Software Engineer Intern} \hfill \textit{Jun 2023 - Aug 2023} \\
+\textit{Tech Company Inc.} \\
+\begin{itemize}
+    \item Developed RESTful APIs using FastAPI, reducing response time by 40\%
+    \item Implemented CI/CD pipeline with GitHub Actions, automating deployment process
+    \item Collaborated with team of 5 engineers on microservices architecture
+\end{itemize}
+
+\vspace{8pt}
+
+\textbf{Research Assistant} \hfill \textit{Jan 2023 - May 2023} \\
+\textit{University AI Lab} \\
+\begin{itemize}
+    \item Built machine learning models for sentiment analysis with 92\% accuracy
+    \item Published research paper on natural language processing techniques
+    \item Mentored 3 undergraduate students on deep learning projects
+\end{itemize}
+
+% Projects
+\section*{Projects}
+\textbf{E-Commerce Platform} \\
+Full-stack web application with React frontend and Node.js backend \\
+\textit{Technologies:} React, Node.js, MongoDB, Stripe API \\
+\begin{itemize}
+    \item Designed scalable architecture supporting 10,000+ concurrent users
+    \item Integrated payment processing system with 99.9\% uptime
+    \item Implemented real-time inventory management system
+\end{itemize}
+
+\vspace{8pt}
+
+\textbf{AI Chatbot} \\
+Intelligent conversational agent using NLP and machine learning \\
+\textit{Technologies:} Python, TensorFlow, Flask, Docker \\
+\begin{itemize}
+    \item Trained transformer model on 100,000+ conversation samples
+    \item Achieved 85\% user satisfaction rate in beta testing
+    \item Deployed containerized application on AWS EC2
+\end{itemize}
+
+\end{document}

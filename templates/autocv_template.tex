@@ -1,0 +1,110 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\definecolor{darkblue}{RGB}{0,51,102}
+
+\pagestyle{empty}
+\setlist{nosep,leftmargin=*}
+
+\titleformat{\section}{\large\bfseries\color{darkblue}}{}{0em}{}[\color{darkblue}\titlerule]
+\titlespacing{\section}{0pt}{10pt}{5pt}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    urlcolor=darkblue,
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+{\Huge \textbf{\color{darkblue}JOHN DOE}} \\
+\vspace{6pt}
+{\large Software Engineer} \\
+\vspace{4pt}
+\href{mailto:john.doe@email.com}{john.doe@email.com} | +1-234-567-8900 | \href{https://linkedin.com/in/johndoe}{LinkedIn} | \href{https://github.com/johndoe}{GitHub}
+\end{center}
+
+\vspace{8pt}
+
+% Professional Summary
+\section*{Professional Summary}
+Results-driven software engineer with expertise in full-stack development and machine learning. Proven track record of building scalable applications and optimizing system performance. Strong problem-solving skills and experience working in agile teams.
+
+% Technical Skills
+\section*{Technical Skills}
+\begin{tabular}{@{}ll}
+\textbf{Languages:} & Python, JavaScript, Java, C++, SQL, TypeScript \\
+\textbf{Web Technologies:} & React, Node.js, FastAPI, Django, Express.js \\
+\textbf{Database:} & MongoDB, PostgreSQL, MySQL, Redis \\
+\textbf{Tools \& Cloud:} & Git, Docker, Kubernetes, AWS, Azure, CI/CD \\
+\textbf{ML/AI:} & TensorFlow, PyTorch, scikit-learn, NLP \\
+\end{tabular}
+
+% Professional Experience
+\section*{Professional Experience}
+
+\textbf{Software Engineer Intern} \hfill \textit{Jun 2023 - Aug 2023} \\
+\textit{Tech Company Inc., San Francisco, CA} \\
+\begin{itemize}
+    \item Architected and developed RESTful APIs using FastAPI, improving response times by 40\% through query optimization
+    \item Implemented comprehensive CI/CD pipeline using GitHub Actions, reducing deployment time from hours to minutes
+    \item Collaborated with cross-functional team of 5 engineers to design microservices architecture serving 50K+ users
+    \item Wrote unit tests achieving 90\% code coverage, significantly reducing production bugs
+\end{itemize}
+
+\vspace{6pt}
+
+\textbf{Research Assistant} \hfill \textit{Jan 2023 - May 2023} \\
+\textit{University AI Research Lab} \\
+\begin{itemize}
+    \item Developed machine learning models for sentiment analysis achieving 92\% accuracy on benchmark datasets
+    \item Co-authored research paper on novel NLP techniques, accepted at international conference
+    \item Mentored 3 undergraduate students on deep learning projects, improving their research capabilities
+    \item Optimized model training pipeline, reducing training time by 60\% using distributed computing
+\end{itemize}
+
+% Education
+\section*{Education}
+
+\textbf{Bachelor of Science in Computer Science} \hfill \textit{Expected May 2024} \\
+University Name, City, State \\
+GPA: 3.8/4.0 | Dean's List: Fall 2021, Spring 2022, Fall 2022, Spring 2023 \\
+\textit{Relevant Coursework:} Data Structures, Algorithms, Machine Learning, Database Systems, Software Engineering
+
+% Projects
+\section*{Notable Projects}
+
+\textbf{E-Commerce Platform} | \textit{React, Node.js, MongoDB, Stripe API} \\
+\begin{itemize}
+    \item Built full-stack e-commerce application supporting 10,000+ concurrent users with 99.9\% uptime
+    \item Integrated Stripe payment processing system handling \$50K+ in transactions
+    \item Implemented real-time inventory management using WebSocket connections
+    \item Designed responsive UI/UX improving mobile conversion rate by 35\%
+\end{itemize}
+
+\vspace{6pt}
+
+\textbf{AI-Powered Chatbot} | \textit{Python, TensorFlow, Flask, Docker, AWS} \\
+\begin{itemize}
+    \item Developed intelligent conversational agent using transformer architecture trained on 100K+ samples
+    \item Achieved 85\% user satisfaction rate and 78\% intent recognition accuracy in production
+    \item Containerized application using Docker and deployed on AWS EC2 with auto-scaling
+    \item Implemented monitoring system using CloudWatch, reducing downtime by 50\%
+\end{itemize}
+
+% Certifications & Awards
+\section*{Certifications \& Awards}
+\begin{itemize}
+    \item AWS Certified Solutions Architect - Associate (2023)
+    \item Best Innovation Award - University Hackathon (2022)
+    \item Google Code Jam Finalist (2021)
+\end{itemize}
+
+\end{document}
